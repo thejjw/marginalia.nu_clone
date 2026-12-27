@@ -1,9 +1,9 @@
 plugins {
     id 'java'
-    id "io.freefair.lombok" version "5.3.3.3"
+    id "io.freefair.lombok" version "9.8.3"
 
-    id "me.champeau.jmh" version "0.6.6"
-    id "de.undercouch.download" version "5.1.0"
+    id "me.champeau.jmh" version "0.7.4"
+    id "de.undercouch.download" version "5.7.0"
 }
 
 repositories {
@@ -48,92 +48,92 @@ dependencies {
     implementation project(':third_party')
 
 
-    implementation 'org.projectlombok:lombok:1.18.24'
-    annotationProcessor 'org.projectlombok:lombok:1.18.24'
+    implementation 'org.projectlombok:lombok:1.18.48'
+    annotationProcessor 'org.projectlombok:lombok:1.18.48'
 
-    implementation 'com.github.jknack:handlebars:4.3.0'
+    implementation 'com.github.jknack:handlebars:4.6.1'
     implementation 'com.github.jknack:handlebars-markdown:4.2.1'
 
-    implementation group: 'com.google.code.gson', name: 'gson', version: '2.9.0'
-    implementation 'io.reactivex.rxjava3:rxjava:3.1.4'
-    implementation "com.sparkjava:spark-core:2.9.3"
-    implementation 'com.opencsv:opencsv:5.6'
+    implementation group: 'com.google.code.gson', name: 'gson', version: '2.15.0'
+    implementation 'io.reactivex.rxjava3:rxjava:3.1.12'
+    implementation "com.sparkjava:spark-core:2.9.4"
+    implementation 'com.opencsv:opencsv:5.12.0'
 
-    implementation group: 'org.apache.logging.log4j', name: 'log4j-api', version: '2.17.1'
-    implementation group: 'org.apache.logging.log4j', name: 'log4j-core', version: '2.17.1'
-    implementation group: 'org.apache.logging.log4j', name: 'log4j-slf4j-impl', version: '2.17.1'
-    implementation group: 'org.apache.logging.log4j', name: 'log4j-api', version: '2.17.1'
-    implementation group: 'org.apache.logging.log4j', name: 'log4j-core', version: '2.17.1'
-    implementation group: 'org.apache.logging.log4j', name: 'log4j-slf4j-impl', version: '2.17.1'
+    implementation group: 'org.apache.logging.log4j', name: 'log4j-api', version: '2.26.1'
+    implementation group: 'org.apache.logging.log4j', name: 'log4j-core', version: '2.26.1'
+    implementation group: 'org.apache.logging.log4j', name: 'log4j-slf4j-impl', version: '2.26.1'
+    implementation group: 'org.apache.logging.log4j', name: 'log4j-api', version: '2.26.1'
+    implementation group: 'org.apache.logging.log4j', name: 'log4j-core', version: '2.26.1'
+    implementation group: 'org.apache.logging.log4j', name: 'log4j-slf4j-impl', version: '2.26.1'
 
-    implementation 'org.slf4j:slf4j-api:1.7.36'
+    implementation 'org.slf4j:slf4j-api:2.0.20'
 
-    implementation 'com.google.guava:guava:31.1-jre'
-    implementation 'com.google.inject:guice:5.1.0'
-    implementation 'com.github.jnr:jnr-ffi:2.2.12'
-    implementation 'org.apache.httpcomponents:httpcore:4.4.15'
-    implementation 'org.apache.httpcomponents:httpclient:4.5.13'
+    implementation 'com.google.guava:guava:33.8.0-jre'
+    implementation 'com.google.inject:guice:7.0.0'
+    implementation 'com.github.jnr:jnr-ffi:2.3.7'
+    implementation 'org.apache.httpcomponents:httpcore:4.4.16'
+    implementation 'org.apache.httpcomponents:httpclient:4.5.14'
     implementation 'com.github.ThatJavaNerd:JRAW:1.1.0'
 
-    implementation group: 'com.h2database', name: 'h2', version: '2.1.210'
-    testImplementation group: 'org.mockito', name: 'mockito-core', version: '4.3.1'
+    implementation group: 'com.h2database', name: 'h2', version: '2.6.260'
+    testImplementation group: 'org.mockito', name: 'mockito-core', version: '5.25.0'
 
-    implementation 'org.jsoup:jsoup:1.14.3'
-    implementation group: 'com.github.crawler-commons', name: 'crawler-commons', version: '1.2'
+    implementation 'org.jsoup:jsoup:1.24.1'
+    implementation group: 'com.github.crawler-commons', name: 'crawler-commons', version: '1.6'
 
-    implementation 'org.mariadb.jdbc:mariadb-java-client:3.0.4'
+    implementation 'org.mariadb.jdbc:mariadb-java-client:4.0.0'
     implementation group: 'net.sf.trove4j', name: 'trove4j', version: '3.0.3'
 
-    implementation 'com.zaxxer:HikariCP:5.0.1'
+    implementation 'com.zaxxer:HikariCP:7.1.0'
 
-    implementation 'org.apache.opennlp:opennlp-tools:1.9.3'
-    implementation 'io.prometheus:simpleclient:0.15.0'
-    implementation 'io.prometheus:simpleclient_servlet:0.15.0'
-    implementation 'io.prometheus:simpleclient_httpserver:0.15.0'
-    implementation 'io.prometheus:simpleclient_hotspot:0.15.0'
-    implementation 'com.fasterxml.jackson.core:jackson-databind:2.13.3'
+    implementation 'org.apache.opennlp:opennlp-tools:3.0.1'
+    implementation 'io.prometheus:simpleclient:0.16.0'
+    implementation 'io.prometheus:simpleclient_servlet:0.16.0'
+    implementation 'io.prometheus:simpleclient_httpserver:0.16.0'
+    implementation 'io.prometheus:simpleclient_hotspot:0.16.0'
+    implementation 'com.fasterxml.jackson.core:jackson-databind:2.23.1'
 
-    implementation group: 'org.yaml', name: 'snakeyaml', version: '1.30'
+    implementation group: 'org.yaml', name: 'snakeyaml', version: '2.7'
 
     implementation 'com.syncthemall:boilerpipe:1.2.2'
-    implementation 'com.github.luben:zstd-jni:1.5.2-2'
-    implementation 'com.github.vladimir-bukhtoyarov:bucket4j-core:7.5.0'
+    implementation 'com.github.luben:zstd-jni:1.6.0-3'
+    implementation 'com.github.vladimir-bukhtoyarov:bucket4j-core:8.0.1'
     implementation 'de.rototor.jeuclid:jeuclid-core:3.1.14'
 
     implementation 'org.imgscalr:imgscalr-lib:4.2'
     implementation 'org.jclarion:image4j:0.7'
 
-    implementation 'commons-net:commons-net:3.6'
-    implementation 'org.eclipse.jgit:org.eclipse.jgit:5.12.0.202106070339-r'
-    implementation 'org.eclipse.jgit:org.eclipse.jgit.ssh.jsch:5.12.0.202106070339-r'
+    implementation 'commons-net:commons-net:3.13.0'
+    implementation 'org.eclipse.jgit:org.eclipse.jgit:8.0.0.202612020050-r'
+    implementation 'org.eclipse.jgit:org.eclipse.jgit.ssh.jsch:7.8.1.202611041320-r'
     implementation 'com.jcraft:jsch:0.1.55'
 
-    implementation group: 'org.apache.commons', name: 'commons-compress', version: '1.21'
-    implementation 'edu.stanford.nlp:stanford-corenlp:4.4.0'
+    implementation group: 'org.apache.commons', name: 'commons-compress', version: '1.28.0'
+    implementation 'edu.stanford.nlp:stanford-corenlp:4.6.0'
 
-    implementation group: 'it.unimi.dsi', name: 'fastutil', version: '8.5.8'
-    implementation 'org.roaringbitmap:RoaringBitmap:0.9.27'
-    implementation group: 'mysql', name: 'mysql-connector-java', version: '8.0.29'
+    implementation group: 'it.unimi.dsi', name: 'fastutil', version: '8.5.19'
+    implementation 'org.roaringbitmap:RoaringBitmap:1.7.2'
+    implementation group: 'mysql', name: 'mysql-connector-java', version: '8.0.33'
 
     implementation 'com.github.Marcono1234:gson-record-type-adapter-factory:0.2.0'
 
-    testImplementation 'org.junit.jupiter:junit-jupiter-api:5.8.2'
+    testImplementation 'org.junit.jupiter:junit-jupiter-api:6.1.3'
     testRuntimeOnly 'org.junit.jupiter:junit-jupiter-engine'
-    testCompileOnly 'org.projectlombok:lombok:1.18.24'
-    testImplementation 'org.projectlombok:lombok:1.18.24'
-    testAnnotationProcessor 'org.projectlombok:lombok:1.18.24'
+    testCompileOnly 'org.projectlombok:lombok:1.18.48'
+    testImplementation 'org.projectlombok:lombok:1.18.48'
+    testAnnotationProcessor 'org.projectlombok:lombok:1.18.48'
 
-    e2eTestImplementation 'org.junit.jupiter:junit-jupiter-api:5.8.2'
+    e2eTestImplementation 'org.junit.jupiter:junit-jupiter-api:6.1.3'
     e2eTestRuntimeOnly 'org.junit.jupiter:junit-jupiter-engine'
-    e2eTestImplementation 'org.projectlombok:lombok:1.18.24'
-    e2eTestAnnotationProcessor 'org.projectlombok:lombok:1.18.22'
-    e2eTestImplementation 'org.testcontainers:mariadb:1.17.1'
-    e2eTestImplementation 'org.testcontainers:nginx:1.17.1'
-    e2eTestImplementation 'org.testcontainers:testcontainers:1.17.1'
-    e2eTestImplementation "org.testcontainers:junit-jupiter:1.17.1"
-    e2eTestImplementation "org.testcontainers:selenium:1.17.1"
-    e2eTestImplementation 'org.seleniumhq.selenium:selenium-remote-driver:4.1.4'
-    e2eTestImplementation 'org.seleniumhq.selenium:selenium-chrome-driver:4.1.4'
+    e2eTestImplementation 'org.projectlombok:lombok:1.18.48'
+    e2eTestAnnotationProcessor 'org.projectlombok:lombok:1.18.48'
+    e2eTestImplementation 'org.testcontainers:mariadb:1.21.4'
+    e2eTestImplementation 'org.testcontainers:nginx:1.21.4'
+    e2eTestImplementation 'org.testcontainers:testcontainers:2.0.5'
+    e2eTestImplementation "org.testcontainers:junit-jupiter:1.21.4"
+    e2eTestImplementation "org.testcontainers:selenium:1.21.4"
+    e2eTestImplementation 'org.seleniumhq.selenium:selenium-remote-driver:4.55.0'
+    e2eTestImplementation 'org.seleniumhq.selenium:selenium-chrome-driver:4.55.0'
 }
 
 configurations {
